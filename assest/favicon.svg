@@ -1,0 +1,175 @@
+
+<svg class="academy-logo"
+     xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 320 390">
+
+  <defs>
+    <linearGradient id="shieldBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#24558B"/>
+      <stop offset="50%" stop-color="#153D70"/>
+      <stop offset="100%" stop-color="#091F40"/>
+    </linearGradient>
+
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF0C5"/>
+      <stop offset="45%" stop-color="#E8C477"/>
+      <stop offset="100%" stop-color="#B98736"/>
+    </linearGradient>
+
+    <linearGradient id="bookBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#C8E4FF"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5"/>
+      <feOffset dy="4"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.3"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Outer Shield -->
+  <path d="M160 8 L305 62 V190
+           Q305 310 160 378
+           Q15 310 15 190 V62 Z"
+        fill="url(#shieldBlue)"
+        stroke="url(#gold)"
+        stroke-width="6"
+        stroke-linejoin="round"/>
+
+  <!-- Inner Shield -->
+  <path d="M160 25 L288 73 V190
+           Q288 295 160 357
+           Q32 295 32 190 V73 Z"
+        fill="none"
+        stroke="#8CCBFF"
+        stroke-width="1.8"/>
+
+  <!-- Inner Decorative Border -->
+  <path d="M160 35 L278 80 V190
+           Q278 283 160 344
+           Q42 283 42 190 V80 Z"
+        fill="none"
+        stroke="#E8C477"
+        stroke-width="0.8"
+        opacity="0.65"/>
+
+  <!-- Graduation Cap -->
+  <g filter="url(#shadow)">
+    <path d="M160 47 L113 66 L160 86 L207 66 Z"
+          fill="url(#gold)"
+          stroke="#FFF0C5"
+          stroke-width="1"/>
+
+    <path d="M128 76 V91
+             Q160 111 192 91 V76
+             L160 90 Z"
+          fill="#DCEBFA"
+          stroke="#E8C477"
+          stroke-width="1"/>
+
+    <path d="M207 66 V91"
+          stroke="#E8C477"
+          stroke-width="3"
+          stroke-linecap="round"/>
+
+    <path d="M207 91 Q215 96 207 104 Q199 96 207 91"
+          fill="url(#gold)"/>
+  </g>
+
+  <!-- Open Book -->
+  <g filter="url(#shadow)">
+    <path d="M160 125
+             Q132 107 98 119
+             L98 158
+             Q132 147 160 168 Z"
+          fill="url(#bookBlue)"
+          stroke="#399CEB"
+          stroke-width="2.5"/>
+
+    <path d="M160 125
+             Q188 107 222 119
+             L222 158
+             Q188 147 160 168 Z"
+          fill="url(#bookBlue)"
+          stroke="#399CEB"
+          stroke-width="2.5"/>
+
+    <path d="M160 125 V170"
+          stroke="#E8C477"
+          stroke-width="3"/>
+
+    <g stroke="#399CEB" stroke-width="1.5"
+       fill="none" stroke-linecap="round">
+      <path d="M108 130 Q130 125 150 136"/>
+      <path d="M108 140 Q130 135 150 146"/>
+      <path d="M108 150 Q130 145 150 156"/>
+
+      <path d="M212 130 Q190 125 170 136"/>
+      <path d="M212 140 Q190 135 170 146"/>
+      <path d="M212 150 Q190 145 170 156"/>
+    </g>
+  </g>
+
+  <!-- ESTABLISHED -->
+  <text x="160" y="191"
+        text-anchor="middle"
+        fill="#E8C477"
+        font-family="Georgia, serif"
+        font-size="9"
+        letter-spacing="3">
+    ESTABLISHED 2026
+  </text>
+
+  <!-- Academy Name -->
+  <g text-anchor="middle"
+     font-family="Georgia, serif"
+     font-weight="bold">
+
+    <text x="160" y="230"
+          fill="#FFFFFF"
+          font-size="25"
+          letter-spacing="0.5">
+      Jubayer
+    </text>
+
+    <text x="160" y="261"
+          fill="#FFFFFF"
+          font-size="23"
+          letter-spacing="0.2">
+      Education
+    </text>
+
+    <text x="160" y="292"
+          fill="url(#gold)"
+          font-size="23"
+          letter-spacing="1">
+      System
+    </text>
+  </g>
+
+  <!-- Golden Divider -->
+  <path d="M90 310 H230"
+        stroke="url(#gold)"
+        stroke-width="2"
+        stroke-linecap="round"/>
+
+  <path d="M153 310 L160 304 L167 310 L160 316 Z"
+        fill="url(#gold)"/>
+
+  <!-- Bottom Decoration -->
+  <g fill="#8CCBFF">
+    <circle cx="116" cy="332" r="2.5"/>
+    <circle cx="138" cy="339" r="2.5"/>
+    <circle cx="160" cy="343" r="3.5"/>
+    <circle cx="182" cy="339" r="2.5"/>
+    <circle cx="204" cy="332" r="2.5"/>
+  </g>
+
+</svg>
