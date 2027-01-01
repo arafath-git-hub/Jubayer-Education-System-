@@ -12,19 +12,74 @@
     <title>Jubayer Education System</title>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link rel="icon" type="image/svg+xml" href="./assets/logo.svg">
 
     <!-- PWA Manifest -->
-    <link rel="manifest" href="manifest.json">
+    <link rel="manifest" href="./manifest.json">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Main CSS -->
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./style.css">
+
+    <style>
+        /* Logo visibility and sizing fix */
+        .logo-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            z-index: 5;
+        }
+
+        .logo-circle {
+            width: 190px;
+            height: 190px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: visible;
+            background: transparent;
+        }
+
+        .main-logo {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: contain;
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .welcome-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-logo {
+            width: 58px;
+            height: 58px;
+            display: block;
+            object-fit: contain;
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 480px) {
+            .logo-circle {
+                width: 165px;
+                height: 165px;
+            }
+
+            .header-logo {
+                width: 48px;
+                height: 48px;
+            }
+        }
+    </style>
 
 </head>
 
@@ -32,41 +87,30 @@
 
     <main id="app">
 
-        <!-- =================================
-             INTRO SCREEN
-        ================================== -->
-
+        <!-- INTRO SCREEN -->
         <section class="intro-screen" id="introScreen">
 
             <div class="intro-glow"></div>
             <div class="intro-glow secondary-glow"></div>
 
-            <!-- Decorative Elements -->
             <div class="decor decor-one"></div>
             <div class="decor decor-two"></div>
             <div class="decor decor-three"></div>
 
-            <!-- Logo -->
+            <!-- Main Logo -->
             <div class="logo-container">
-
                 <div class="logo-circle">
-
                     <img
-                        src="assets/logo.svg"
+                        src="./assets/logo.svg"
                         alt="Jubayer Education System Logo"
                         class="main-logo"
                     >
-
                 </div>
-
             </div>
 
-            <!-- Intro Content -->
             <div class="intro-content">
 
-                <p class="welcome-small">
-                    WELCOME TO
-                </p>
+                <p class="welcome-small">WELCOME TO</p>
 
                 <h1>
                     JUBAYER
@@ -81,79 +125,49 @@
 
             </div>
 
-            <!-- Start Button -->
-            <button
-                id="startBtn"
-                class="start-button"
-                type="button"
-            >
-
+            <button id="startBtn" class="start-button" type="button">
                 <span>GET STARTED</span>
-
                 <span class="button-arrow">→</span>
-
             </button>
 
-            <!-- Footer -->
             <div class="intro-footer">
-
                 <span>LEARN</span>
                 <span class="footer-dot">•</span>
                 <span>GROW</span>
                 <span class="footer-dot">•</span>
                 <span>ACHIEVE</span>
-
             </div>
 
         </section>
 
+        <!-- WELCOME SCREEN -->
+        <section class="welcome-screen hidden" id="welcomeScreen">
 
-        <!-- =================================
-             WELCOME SCREEN
-        ================================== -->
-
-        <section
-            class="welcome-screen hidden"
-            id="welcomeScreen"
-        >
-
-            <!-- Top Header -->
             <header class="welcome-top">
 
                 <div class="welcome-brand">
 
                     <img
-                        src="assets/logo.svg"
+                        src="./assets/logo.svg"
                         alt="JSE Logo"
                         class="header-logo"
                     >
 
                     <div class="brand-information">
-
                         <h3>JUBAYER</h3>
-
                         <p>EDUCATION SYSTEM</p>
-
                     </div>
 
                 </div>
 
-                <span class="version">
-                    VERSION 1.0
-                </span>
+                <span class="version">VERSION 1.0</span>
 
             </header>
 
-
-            <!-- Main Welcome Content -->
             <div class="welcome-main">
 
                 <div class="welcome-icon">
-
-                    <div class="icon-ring">
-                        ✦
-                    </div>
-
+                    <div class="icon-ring">✦</div>
                 </div>
 
                 <p class="welcome-label">
@@ -166,86 +180,53 @@
                 </h2>
 
                 <p class="welcome-description">
-
                     A complete digital learning platform
                     designed to connect students, teachers
                     and education.
-
                 </p>
-
-
-                <!-- Feature Information -->
 
                 <div class="welcome-features">
 
                     <div class="feature-item">
-
                         <div class="feature-icon">01</div>
-
                         <div>
                             <h4>Learn Better</h4>
                             <p>Explore your learning journey.</p>
                         </div>
-
                     </div>
 
-
                     <div class="feature-item">
-
                         <div class="feature-icon">02</div>
-
                         <div>
                             <h4>Grow Together</h4>
                             <p>Connect with your educators.</p>
                         </div>
-
                     </div>
 
-
                     <div class="feature-item">
-
                         <div class="feature-icon">03</div>
-
                         <div>
                             <h4>Achieve More</h4>
                             <p>Build a brighter future.</p>
                         </div>
-
                     </div>
 
                 </div>
 
-
-                <!-- Continue Button -->
-
-                <button
-                    id="continueBtn"
-                    class="primary-button"
-                    type="button"
-                >
-
+                <button id="continueBtn" class="primary-button" type="button">
                     <span>CONTINUE</span>
-
                     <span class="button-arrow">→</span>
-
                 </button>
 
             </div>
-
-
-            <!-- Bottom Footer -->
 
             <footer class="welcome-bottom">
 
                 <div class="footer-line"></div>
 
-                <p>
-                    JUBAYER EDUCATION SYSTEM
-                </p>
+                <p>JUBAYER EDUCATION SYSTEM</p>
 
-                <span>
-                    LEARN • GROW • ACHIEVE
-                </span>
+                <span>LEARN • GROW • ACHIEVE</span>
 
             </footer>
 
@@ -253,10 +234,7 @@
 
     </main>
 
-
-    <!-- Main JavaScript -->
-    <script src="main.js"></script>
+    <script src="./main.js"></script>
 
 </body>
-
 </html>
